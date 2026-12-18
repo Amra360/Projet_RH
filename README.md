@@ -27,8 +27,3 @@ Données simulées.
 - 95 % des départs surviennent avant 3 ans d'ancienneté
 - La démission est le premier motif de départ
 - (ajoute ici tes propres conclusions)
-
-## Captures
-![Page 1](captures/page1.png)
-![Page 2](captures/page2.png)
-![Page 3](captures/page3.png)
